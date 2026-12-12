@@ -2,6 +2,12 @@
 
 Lumen Studio is a browser-based photo and video lighting simulator built with Vite, React, TypeScript, Tailwind CSS, and Three.js. It includes five studio presets, an interactive 3D cyclorama, a live virtual camera, and progressive GPU path tracing.
 
+## Preview
+
+[Open live demo](https://arkhamiteuz.github.io/lumen-studio/)
+
+[![Lumen Studio interface](docs/preview.jpg)](https://arkhamiteuz.github.io/lumen-studio/)
+
 ## Run the production build offline
 
 If you cloned the repository, run `npm ci` and `npm run build` to create `dist`. The downloadable archive already includes this directory. Serve it with a local static HTTP server. The build includes the JavaScript, shaders, fonts, and procedural scene geometry.
