@@ -41,3 +41,7 @@ npm run build
 Exposure controls follow EV₁₀₀. Fixture output uses scene-relative values and a fixed exposure calibration. Live PBR uses rectangular area lights, shadow-map approximations, and depth-buffer blur. Path Trace models light transport through the scene and accumulates up to 256 samples. It restarts after edits and falls back to Live PBR when required GPU features are unavailable.
 
 The path tracer uses Three.js 0.180.0, three-gpu-pathtracer 0.0.24, and three-mesh-bvh 0.9.1. Frame rate and path trace convergence time depend on the browser, GPU, and model complexity.
+
+## License
+
+The project source code is licensed under the [MIT License](LICENSE).
